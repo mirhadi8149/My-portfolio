@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+    <div>
+    <header class="1">
+        <h1 id="h1">Sign up</h1>
+            Introduction 
+        </h1>
+        <p>
+            Thanks for choosing sign up with us. Please be aware that all information we recieve will be confidential and no third party will not access to your information without your permission.
+        </p>
+    </header>
+    </div>
+    <nav>
+                    <p>
+                        <a href="index.html">
+                            Go to the main page
+                        </a>
+                        <p>
+    <a href="about.html">
+        About me
+    </a> 
+</p>
+<p>
+    <a href="contacts.html">
+        Contact me
+    </a>
+</p>
+    </nav>
+    <main class="main">
+        <section>
+            <div><h1 id="h1">
+                How to fill out:
+            </h1>
+            <p>
+                Please fill out this form and do not miss any required field. Note by filling out the rest, we will be able to serve you more better.
+            </p>
+            <p>
+                <!-- This boton is created for practice -->
+                <button dissabled id="dissabled" boton>start form</button>
+            </p>
+            </div>
+                                <form action="https://google.com" method="get" class="form" id="form">
+                <fieldset>
+                    <legend>Personal information</legend>
+                    <p>
+    <label for="full name">
+        Full name
+    </label>
+        <input type="text" name="full name" id="full name" 
+    placeholder="Enter your full name. (E.G example example)" required autofocus>
+    </p>
+    <p>
+        <label for="Email address">
+            Email address
+        </label>
+        <input type="email" name="email address" id="email address"
+        placeholder="Enter your email address (E.G example@example.com)" required>
+    </p>
+    <p>
+        <label for="password">
+            password
+        </label>
+        <input type="password" name="password" id="password" 
+        placeholder="Enter your password (at list 8 charactors with uper and lower case letters, numbers, and synbles.)"
+        pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[^a-zA-Z0-9]).{8,}" required
+        aria-describedby="password-help">
+    </p>
+    <p>
+        <label for="confirm">
+            Confirm password
+        </label>
+<p><input type="password" name="confirm" id="confirm"
+placeholder="Reenter your privious password"
+pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[^a-zA-Z0-9]).{8,}" required
+aria-describedby="Confirm password-help">
+    </p>
+    </p>
+</fieldset>
+<div><fieldset>
+    <legend>Contact information</legend>
+
+                                                        <p>
+                                                            <label for="phone number">
+                        phone number
+                    </label>
+                    </p>
+                    <p>
+                        <input type="tel" name="phone number" id="phone number"
+                    placeholder="Enter your phone number"required>
+                    </p>
+<p>
+    <label for="mobile phone">
+    mobile phone
+</label>
+    <input type="tel" name="mobile phone" id="mobile phone"
+    placeholder="Enter your mobile number and include your country code" >
+    <p id="Prefered">
+        Prefered method of contact:
+    </p>
+    <p>
+        <label for="email radio">
+            Email
+        </label>
+        <input type="radio" name="method" id="email radio" value="email">
+    </p>
+<p>
+    <label for="phone radio">
+        phone
+    </label>
+    <input type="radio" name="method" id="phone radio" value="phone">
+</p>
+</fieldset>
+</div>
+<fieldset>
+    <legend>updates</legend>
+<p>
+    <label for="check">
+        Send me updates
+    </label>
+</p>
+<p>
+    <input type="checkbox" name="check" id="check">
+</p>
+</fieldset>
+<div><fieldset>
+    <legend>Date of birth</legend>
+<p>
+        <label for="date">
+        Date of birth
+    </label>
+    <input type="date" name="dob" id="date"
+    placeholder="Enter your date of birth (DD/MM/YYYY)" required>
+    </p>
+    </fieldset>
+    </div>
+    <div><fieldset>
+        <legend>address and post code</legend>
+    <p>
+        <label for="location">
+            address 
+        </label>
+        <p>
+            <textarea cols="" rows="" id="location">
+            </textarea>
+            </p>
+            <p>
+                <label for="post code">
+                    post code
+                </label>
+                <p>
+                    <input type="tex" name="post code" id="post code" 
+                    pattern="[ABCEGHJKLMNPRSTVXY][0-9][ABCEGHJKLMNPRSTVWXYZ] ?[0-9][ABCEGHJKLMNPRSTVWXYZ][0-9]" max="7" placeholder="Enter your post code (E.G A1A 1A1)"required>
+                            </p>
+                                                    </fieldset>
+                                                    </div>
+<div>
+            <fieldset>
+                <legend>Add files</legend>
+                <p>
+                                                        <label for="file">
+                    Uploade files. you can submit more than a file with more than one format.
+                </label>
+            </p>
+            <p>
+                <input type="f" name="file" id="file" accept="..txt,.docx,.pdf,.png,.jpg,.mp3,.mp4">
+                            </p>
+                            </fieldset>
+</div>
+                <!-- I would like to create a range control and a combo box for llearning them better.-->
+                 <fieldset>
+                    <legend>Satisfaction from our services.</legend>
+                    <label for="range">
+                        <p>From 1 to 5< how  much satisfied you are from what we offer here? (1 mean very satisfied  and 5 means dissatisfied.)</p>
+                    </label>
+                    <input type="range" name="range" id="range" min="1" max="5">
+                 </fieldset>
+                 <fieldset>
+                    <legend>
+                        our update time                    </legend>
+                        <label for="select">
+                            How do you want to get update?
+                        </label>
+                        <select id="select" name="select">
+                            <option value="weekly">
+                                weekly
+                            </option>
+                            <option value="monthly">
+                                monthly
+                            </option>
+                            <option value="dayly">
+                                dayly
+                            </option>
+                            <option value="never" selected>
+                                never 
+                            </option>
+                        </select>
+                 </fieldset>
+                 <div>
+<fieldset>
+    <legend>submit</legend>
+                            <p>
+                                <input type="submit" name="submit" id="submit" value="submit the form">
+                            </p>
+                </fieldset>
+                </div>
+
+            </form>
+        </section>
+    </main>
+    <footer class="1">
+        <p> 
+            Copyright 2027</p>
+                    <p>
+                        <a href="index.html">
+                            Go to the main page
+                        </a>
+                    </p>        
+<p>
+    <a href="about.html">About me</a>  </p>
+<p><a href="contacts.html">Contact me</a></p>
+                       </footer>
+                       <P>
+                        <A href="#h1">
+                            Go to top
+                        </A>
+                       </P>
+                       <p>
+                        <a href="#form">
+                            Go to form
+                        </a>
+                       </p>
+</body>
+</html>

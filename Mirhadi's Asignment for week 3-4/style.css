@@ -1,0 +1,59 @@
+*{
+    background-color: white;
+}
+h1{
+    font-family:bold ;
+font-size: 30px;
+    text-align: center;
+    text-decoration:underline;
+        color: #17365D ;}
+        h2{
+            color: #2874A6;
+            font-family: Arial, sans-serif;
+            font-size: 24PX;
+font-style: normal;
+text-align: center;        
+}
+img{
+    width: 200px;
+    height: 200px;
+    border: 3PX solid #0011DD ;
+    padding: 60PX;
+    margin: 60px;
+
+}
+p{
+    color: #BB0000;
+}
+#S2{
+    background-color: ghostwhite;
+}
+#S2>P{
+    color:#003A00 ;
+    background-color: black;
+    font-weight: bold;
+    font-style: italic;
+    line-height: 30px;
+    }
+MAIN P{
+    color: gray;
+    background-color: black;
+}
+:focus-visible{
+    outline: 8PX solid blue;
+    outline-offset: 5px;
+}
+.F1{
+    font-family: 'Courier New', Courier, monospace, 'Times New Roman', Times, serif Arial, Helvetica, sans-serif;
+    font-size: 1.3rem;
+}
+legend{
+    text-decoration: dashed;
+    text-align: center;
+}div>p{
+    color: #FFD8A8;
+    background-color: ghostwhite;
+}
+/**
+I just tried to play around with CSS in a responsible way. I have shown what I had done to one of my friends and did not use AI since this assignment was for week 4. I am ready to get any constructive feedback and thanks for all you have done. 
+*/
